@@ -1,6 +1,10 @@
 """Набір Python-утиліт: головне меню (лабораторна робота 02)."""
+import calculator
 
-UTILITIES = {}
+
+UTILITIES = {
+    "1": ("Калькулятор", calculator.run),
+}
 
 
 def main() -> None:
