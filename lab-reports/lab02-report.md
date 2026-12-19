@@ -28,9 +28,31 @@
 - [x] Робота з гілками (`feature/...`, `docs/...`)
 - [x] Використання Pull Request (PR #6–#10)
 - [x] Вирішення конфлікту злиття (PR #9)
-- [ ] Робота з Git у VS Code — ⚠️ **виконати самостійно**: зробити хоча б один коміт або перемикання гілки через панель Source Control і додати знімок сюди
+- [x] Робота з Git у VS Code: гілка, коміт, публікація й перемикання гілок через панель Source Control (PR #12, див. нижче)
 - [x] Файл `.gitignore`
 - [x] Issues (#1–#5) і реліз `v1.0.0`
+
+### Робота з Git у VS Code
+
+Частину роботи виконано без термінала, вбудованими засобами Git у VS Code (панель **Source Control**):
+
+1. створено гілку `docs/vscode` (назва гілки в рядку стану → **Create new branch**);
+2. змінено `README.md`, у полі **Message** введено повідомлення `docs: note VS Code Git workflow` → **Commit**;
+3. гілку опубліковано на GitHub кнопкою **Publish Branch**;
+4. виконано перемикання назад на `main` через список гілок у рядку стану;
+5. зміни злито в `main` через [Pull Request #12](https://github.com/diablozero/opi-lab02-python-utils/pull/12).
+
+Підготовка коміту: повідомлення, змінений файл і граф історії гілок у панелі Source Control:
+
+![Коміт у VS Code](img/vscode-commit.webp)
+
+Після коміту в графі з'явився новий коміт на гілці `docs/vscode`, кнопка змінилася на **Publish Branch**:
+
+![Після коміту](img/vscode-committed.webp)
+
+Після перемикання на `main`: у рядку стану `main`, зміни з гілки `docs/vscode` ще не злиті:
+
+![Перемикання на main](img/vscode-main.webp)
 
 ### Особистий внесок: гілки, Pull Request і коміти
 
