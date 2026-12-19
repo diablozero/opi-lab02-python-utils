@@ -1,6 +1,7 @@
 """Набір Python-утиліт: головне меню (лабораторна робота 02)."""
 import calculator
 import password_generator
+import text_tools
 import unit_converter
 
 
@@ -8,6 +9,7 @@ UTILITIES = {
     "1": ("Калькулятор", calculator.run),
     "2": ("Конвертер одиниць", unit_converter.run),
     "3": ("Генератор паролів", password_generator.run),
+    "4": ("Аналіз тексту", text_tools.run),
 }
 
 
