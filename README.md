@@ -50,3 +50,4 @@ python main.py
 - завдання ведуться в [Issues](https://github.com/diablozero/opi-lab02-python-utils/issues), Pull Request закриває своє завдання через `Closes #N`;
 - повідомлення комітів оформлено за [Conventional Commits](https://www.conventionalcommits.org/uk/v1.0.0/);
 - історія змін — у [CHANGELOG.md](CHANGELOG.md).
+- частину роботи з Git (гілка, коміт, публікація) виконано через панель Source Control у VS Code.
