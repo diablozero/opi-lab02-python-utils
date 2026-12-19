@@ -1,9 +1,11 @@
 """Набір Python-утиліт: головне меню (лабораторна робота 02)."""
 import calculator
+import unit_converter
 
 
 UTILITIES = {
     "1": ("Калькулятор", calculator.run),
+    "2": ("Конвертер одиниць", unit_converter.run),
 }
 
 
